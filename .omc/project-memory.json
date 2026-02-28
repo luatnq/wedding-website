@@ -126,8 +126,8 @@
     },
     {
       "path": "package.json",
-      "accessCount": 2,
-      "lastAccessed": 1772292071962,
+      "accessCount": 3,
+      "lastAccessed": 1772295502791,
       "type": "file"
     },
     {
@@ -230,6 +230,12 @@
       "path": "css/animation.css",
       "accessCount": 1,
       "lastAccessed": 1772293664976,
+      "type": "file"
+    },
+    {
+      "path": "vercel.json",
+      "accessCount": 1,
+      "lastAccessed": 1772295509729,
       "type": "file"
     }
   ],

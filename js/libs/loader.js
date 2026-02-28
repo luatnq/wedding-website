@@ -69,8 +69,7 @@ const loadConfetti = (c) => {
 const loadAdditionalFont = (c) => {
 
     const fonts = [
-        { css: 'https://fonts.googleapis.com/css2?family=Sacramento&display=swap', family: 'Sacramento' },
-        { css: 'https://fonts.googleapis.com/css2?family=Noto+Naskh+Arabic&display=swap', family: 'Noto Naskh Arabic' },
+        { css: 'https://fonts.googleapis.com/css2?family=Dancing+Script:wght@400;700&display=swap', family: 'Dancing Script' },
     ];
 
     /**

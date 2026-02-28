@@ -1,0 +1,12 @@
+{"t":0,"agent":"a3004f8","agent_type":"Explore","event":"agent_start","parent_mode":"none"}
+{"t":0,"agent":"a3004f8","agent_type":"Explore","event":"agent_stop","success":true,"duration_ms":54464}
+{"t":0,"agent":"a14c639","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"a7ec85e","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"ab8d3ed","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"a4fd5a0","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"a5897ad","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"a7626d2","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"system","event":"skill_invoked","skill_name":"superpowers:brainstorming"}
+{"t":0,"agent":"a750136","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"a9886f6","agent_type":"unknown","event":"agent_stop","success":true}
+{"t":0,"agent":"ae48960","agent_type":"unknown","event":"agent_stop","success":true}

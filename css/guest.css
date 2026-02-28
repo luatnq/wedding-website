@@ -12,11 +12,8 @@ html {
 }
 
 .font-esthetic {
-    font-family: 'Sacramento', cursive !important;
-}
-
-.font-arabic {
-    font-family: 'Noto Naskh Arabic', serif !important;
+    font-family: 'Dancing Script', cursive !important;
+    color: var(--wedding-primary);
 }
 
 .img-center-crop {
@@ -27,13 +24,8 @@ html {
     object-fit: cover;
 }
 
-html[data-bs-theme="dark"] .btn-transparent {
-    background-color: rgba(var(--bs-dark-rgb), 0.5) !important;
-    backdrop-filter: blur(0.5rem);
-}
-
-html[data-bs-theme="light"] .btn-transparent {
-    background-color: rgba(var(--bs-light-rgb), 0.5) !important;
+.btn-transparent {
+    background-color: rgba(253, 248, 244, 0.6) !important;
     backdrop-filter: blur(0.5rem);
 }
 
@@ -45,30 +37,17 @@ html[data-bs-theme="light"] .btn-transparent {
     z-index: 1056;
 }
 
-html[data-bs-theme="light"] .color-theme-svg {
-    color: rgb(255, 255, 255);
-    background-color: var(--bs-light);
+.color-theme-svg {
+    color: var(--wedding-bg);
+    background-color: var(--wedding-bg);
 }
 
-html[data-bs-theme="dark"] .color-theme-svg {
-    color: rgb(0, 0, 0);
-    background-color: var(--bs-dark);
+.bg-light-dark {
+    background-color: var(--wedding-bg);
 }
 
-html[data-bs-theme="light"] .bg-light-dark {
-    background-color: rgb(var(--bs-light-rgb));
-}
-
-html[data-bs-theme="dark"] .bg-light-dark {
-    background-color: rgb(var(--bs-dark-rgb));
-}
-
-html[data-bs-theme="light"] .bg-white-black {
-    background-color: rgb(var(--bs-white-rgb));
-}
-
-html[data-bs-theme="dark"] .bg-white-black {
-    background-color: rgb(var(--bs-black-rgb));
+.bg-white-black {
+    background-color: var(--wedding-bg-alt);
 }
 
 .bg-cover-home {
@@ -112,4 +91,92 @@ svg {
 
 .no-gap-bottom {
     margin-bottom: -0.75rem !important;
+}
+
+/* Wedding welcome page */
+.welcome-bg {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.welcome-overlay {
+    background: linear-gradient(
+        to bottom,
+        rgba(40, 30, 25, 0.35) 0%,
+        rgba(40, 30, 25, 0.5) 50%,
+        rgba(40, 30, 25, 0.35) 100%
+    );
+}
+
+/* Wedding countdown */
+.countdown-box {
+    border-color: var(--wedding-accent) !important;
+    background-color: var(--wedding-card);
+}
+
+.countdown-box p {
+    color: var(--wedding-primary);
+    font-weight: 500;
+}
+
+/* Wedding section headings */
+section h2.font-esthetic {
+    color: var(--wedding-primary);
+}
+
+/* Wedding cards */
+.border {
+    border-color: var(--wedding-border) !important;
+}
+
+/* Gold accent on form elements */
+.form-control:focus,
+.form-select:focus {
+    border-color: var(--wedding-accent) !important;
+    box-shadow: 0 0 0 0.2rem rgba(201, 168, 76, 0.25) !important;
+}
+
+/* Primary button override */
+.btn-primary {
+    background-color: var(--wedding-primary) !important;
+    border-color: var(--wedding-primary) !important;
+}
+
+.btn-primary:hover {
+    background-color: var(--wedding-primary-light) !important;
+    border-color: var(--wedding-primary-light) !important;
+}
+
+/* Couple photo in bride section */
+.img-couple-large {
+    width: 16rem;
+    height: 16rem;
+    max-width: 90%;
+    object-fit: cover;
+    border: 4px solid var(--wedding-accent) !important;
+    box-shadow: var(--wedding-shadow-lg);
+}
+
+/* Love animation hearts color */
+.animate-love {
+    color: var(--wedding-primary-light);
+}
+
+/* Quote cards */
+.quote-card {
+    background-color: var(--wedding-card);
+    border-left: 3px solid var(--wedding-accent) !important;
+}
+
+/* Progress bar */
+.progress-bar {
+    background-color: var(--wedding-primary) !important;
+}
+
+/* Alert info */
+.alert-info {
+    background-color: var(--wedding-card) !important;
+    border-color: var(--wedding-border) !important;
+    color: var(--wedding-text) !important;
 }

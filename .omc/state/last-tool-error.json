@@ -1,0 +1,7 @@
+{
+  "tool_name": "Read",
+  "tool_input_preview": "{\"file_path\":\"/Users/luatnq/workspace/olhub/wedding-website\"}",
+  "error": "EISDIR: illegal operation on a directory, read '/Users/luatnq/workspace/olhub/wedding-website'",
+  "timestamp": "2026-02-28T15:20:15.659Z",
+  "retry_count": 1
+}

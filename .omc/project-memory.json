@@ -1,0 +1,237 @@
+{
+  "version": "1.0.0",
+  "lastScanned": 1772291977426,
+  "projectRoot": "/Users/luatnq/workspace/olhub/wedding-website",
+  "techStack": {
+    "languages": [
+      {
+        "name": "JavaScript/TypeScript",
+        "version": null,
+        "confidence": "high",
+        "markers": [
+          "package.json"
+        ]
+      }
+    ],
+    "frameworks": [
+      {
+        "name": "esbuild",
+        "version": "0.25.10",
+        "category": "build"
+      }
+    ],
+    "packageManager": "npm",
+    "runtime": null
+  },
+  "build": {
+    "buildCommand": "npm run build",
+    "testCommand": null,
+    "lintCommand": null,
+    "devCommand": "npm run dev",
+    "scripts": {
+      "lint:js": "eslint js",
+      "lint:css": "stylelint css",
+      "lint:html": "htmlhint **/*.html",
+      "dev": "npx esbuild js/*.js --bundle --outdir=dist --servedir=. --serve=8080",
+      "build": "npx esbuild js/*.js --bundle --minify --outdir=dist",
+      "build:public": "npm run build && node -e \"const fs = require('fs-extra'); fs.ensureDir('public').then(() => Promise.all(['assets', 'css', 'dist', 'index.html', 'dashboard.html'].map((f) => fs.copy(f, 'public/' + f)))).then(() => console.log('✅ Successfully!'));\""
+    }
+  },
+  "conventions": {
+    "namingStyle": null,
+    "importStyle": null,
+    "testPattern": null,
+    "fileOrganization": null
+  },
+  "structure": {
+    "isMonorepo": false,
+    "workspaces": [],
+    "mainDirectories": [
+      "assets"
+    ],
+    "gitBranches": {
+      "defaultBranch": "4.x",
+      "branchingStrategy": null
+    }
+  },
+  "customNotes": [],
+  "directoryMap": {
+    "assets": {
+      "path": "assets",
+      "purpose": "Static assets",
+      "fileCount": 0,
+      "lastAccessed": 1772291977402,
+      "keyFiles": []
+    },
+    "css": {
+      "path": "css",
+      "purpose": null,
+      "fileCount": 4,
+      "lastAccessed": 1772291977403,
+      "keyFiles": [
+        "admin.css",
+        "animation.css",
+        "common.css",
+        "guest.css"
+      ]
+    },
+    "js": {
+      "path": "js",
+      "purpose": null,
+      "fileCount": 2,
+      "lastAccessed": 1772291977407,
+      "keyFiles": [
+        "admin.js",
+        "guest.js"
+      ]
+    },
+    "js/app": {
+      "path": "js/app",
+      "purpose": "Application code",
+      "fileCount": 0,
+      "lastAccessed": 1772291977407,
+      "keyFiles": []
+    }
+  },
+  "hotPaths": [
+    {
+      "path": "index.html",
+      "accessCount": 77,
+      "lastAccessed": 1772294360561,
+      "type": "file"
+    },
+    {
+      "path": "css/guest.css",
+      "accessCount": 5,
+      "lastAccessed": 1772294319413,
+      "type": "file"
+    },
+    {
+      "path": "css/common.css",
+      "accessCount": 4,
+      "lastAccessed": 1772293812499,
+      "type": "file"
+    },
+    {
+      "path": "js/app/guest/guest.js",
+      "accessCount": 3,
+      "lastAccessed": 1772292518999,
+      "type": "file"
+    },
+    {
+      "path": "dashboard.html",
+      "accessCount": 3,
+      "lastAccessed": 1772292850581,
+      "type": "file"
+    },
+    {
+      "path": "package.json",
+      "accessCount": 2,
+      "lastAccessed": 1772292071962,
+      "type": "file"
+    },
+    {
+      "path": "eslint.config.mjs",
+      "accessCount": 2,
+      "lastAccessed": 1772292073004,
+      "type": "file"
+    },
+    {
+      "path": "README.md",
+      "accessCount": 2,
+      "lastAccessed": 1772292076843,
+      "type": "file"
+    },
+    {
+      "path": "js/guest.js",
+      "accessCount": 2,
+      "lastAccessed": 1772292077386,
+      "type": "file"
+    },
+    {
+      "path": "js/admin.js",
+      "accessCount": 2,
+      "lastAccessed": 1772292077843,
+      "type": "file"
+    },
+    {
+      "path": "js/connection/request.js",
+      "accessCount": 2,
+      "lastAccessed": 1772292083109,
+      "type": "file"
+    },
+    {
+      "path": "js/common/util.js",
+      "accessCount": 2,
+      "lastAccessed": 1772292083610,
+      "type": "file"
+    },
+    {
+      "path": "js/libs/loader.js",
+      "accessCount": 2,
+      "lastAccessed": 1772292833305,
+      "type": "file"
+    },
+    {
+      "path": "",
+      "accessCount": 2,
+      "lastAccessed": 1772292858768,
+      "type": "directory"
+    },
+    {
+      "path": ".stylelintrc.json",
+      "accessCount": 1,
+      "lastAccessed": 1772292024326,
+      "type": "file"
+    },
+    {
+      "path": "js/common/theme.js",
+      "accessCount": 1,
+      "lastAccessed": 1772292040990,
+      "type": "file"
+    },
+    {
+      "path": "js/app/admin/admin.js",
+      "accessCount": 1,
+      "lastAccessed": 1772292041337,
+      "type": "file"
+    },
+    {
+      "path": "js/common/session.js",
+      "accessCount": 1,
+      "lastAccessed": 1772292043504,
+      "type": "file"
+    },
+    {
+      "path": "js/libs/bootstrap.js",
+      "accessCount": 1,
+      "lastAccessed": 1772292043744,
+      "type": "file"
+    },
+    {
+      "path": "CLAUDE.md",
+      "accessCount": 1,
+      "lastAccessed": 1772292147528,
+      "type": "file"
+    },
+    {
+      "path": "css",
+      "accessCount": 1,
+      "lastAccessed": 1772292745857,
+      "type": "directory"
+    },
+    {
+      "path": "js",
+      "accessCount": 1,
+      "lastAccessed": 1772292813534,
+      "type": "directory"
+    },
+    {
+      "path": "css/animation.css",
+      "accessCount": 1,
+      "lastAccessed": 1772293664976,
+      "type": "file"
+    }
+  ],
+  "userDirectives": []
+}

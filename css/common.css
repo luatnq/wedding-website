@@ -1,13 +1,31 @@
+:root {
+    --wedding-primary: #800020;
+    --wedding-primary-light: #a3324b;
+    --wedding-primary-rgb: 128, 0, 32;
+    --wedding-accent: #c9a84c;
+    --wedding-accent-rgb: 201, 168, 76;
+    --wedding-bg: #fdf8f4;
+    --wedding-bg-alt: #f9f0e8;
+    --wedding-card: #fff9f5;
+    --wedding-text: #4a3728;
+    --wedding-text-light: #7a6555;
+    --wedding-border: rgba(201, 168, 76, 0.3);
+    --wedding-shadow: 0 2px 15px rgba(128, 0, 32, 0.08);
+    --wedding-shadow-lg: 0 4px 25px rgba(128, 0, 32, 0.12);
+}
+
 html {
     scroll-behavior: smooth !important;
     width: 100vw !important;
 }
 
 body {
-    font-family: 'Josefin Sans', sans-serif !important;
+    font-family: 'Be Vietnam Pro', sans-serif !important;
     padding: 0 !important;
     width: 100% !important;
     overflow-x: hidden !important;
+    color: var(--wedding-text) !important;
+    background-color: var(--wedding-bg) !important;
 }
 
 i {
@@ -28,81 +46,49 @@ svg>path {
     transition: color 350ms ease;
 }
 
-html[data-bs-theme="dark"] .navbar {
-    background-color: rgba(var(--bs-dark-rgb), 0.75) !important;
+.navbar {
+    background-color: rgba(253, 248, 244, 0.85) !important;
     backdrop-filter: blur(0.5rem);
+    border-top-color: var(--wedding-border) !important;
 }
 
-html[data-bs-theme="light"] .navbar {
-    background-color: rgba(var(--bs-light-rgb), 0.75) !important;
-    backdrop-filter: blur(0.5rem);
+.nav-link {
+    color: var(--wedding-text-light) !important;
 }
 
-html[data-bs-theme="dark"] .text-theme-auto {
-    color: rgb(var(--bs-light-rgb));
+.nav-link.active,
+.nav-link:hover {
+    color: var(--wedding-primary) !important;
 }
 
-html[data-bs-theme="light"] .text-theme-auto {
-    color: rgb(var(--bs-dark-rgb));
+.text-theme-auto {
+    color: var(--wedding-text);
 }
 
-html[data-bs-theme="dark"] .nav-link {
-    color: rgba(var(--bs-white-rgb), 0.5);
+.bg-theme-auto {
+    background-color: var(--wedding-card);
+    border: 1px solid var(--wedding-border);
 }
 
-html[data-bs-theme="light"] .nav-link {
-    color: rgba(var(--bs-black-rgb), 0.5);
-}
-
-html[data-bs-theme="dark"] .bg-theme-auto {
-    background-color: var(--bs-gray-800);
-}
-
-html[data-bs-theme="light"] .bg-theme-auto {
-    background-color: var(--bs-gray-100);
-}
-
-html[data-bs-theme="dark"] .btn-outline-auto {
-    --bs-btn-color: var(--bs-light);
-    --bs-btn-border-color: var(--bs-light);
-    --bs-btn-hover-color: var(--bs-black);
-    --bs-btn-hover-bg: var(--bs-light);
-    --bs-btn-hover-border-color: var(--bs-light);
-    --bs-btn-focus-shadow-rgb: var(--bs-light-rgb);
-    --bs-btn-active-color: var(--bs-black);
-    --bs-btn-active-bg: var(--bs-light);
-    --bs-btn-active-border-color: var(--bs-light);
+.btn-outline-auto {
+    --bs-btn-color: var(--wedding-primary);
+    --bs-btn-border-color: var(--wedding-primary);
+    --bs-btn-hover-color: #fff;
+    --bs-btn-hover-bg: var(--wedding-primary);
+    --bs-btn-hover-border-color: var(--wedding-primary);
+    --bs-btn-focus-shadow-rgb: var(--wedding-primary-rgb);
+    --bs-btn-active-color: #fff;
+    --bs-btn-active-bg: var(--wedding-primary-light);
+    --bs-btn-active-border-color: var(--wedding-primary-light);
     --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
-    --bs-btn-disabled-color: var(--bs-light);
+    --bs-btn-disabled-color: var(--wedding-primary);
     --bs-btn-disabled-bg: transparent;
-    --bs-btn-disabled-border-color: var(--bs-light);
+    --bs-btn-disabled-border-color: var(--wedding-primary);
     --bs-gradient: none;
 }
 
-html[data-bs-theme="light"] .btn-outline-auto {
-    --bs-btn-color: var(--bs-dark);
-    --bs-btn-border-color: var(--bs-dark);
-    --bs-btn-hover-color: var(--bs-white);
-    --bs-btn-hover-bg: var(--bs-dark);
-    --bs-btn-hover-border-color: var(--bs-dark);
-    --bs-btn-focus-shadow-rgb: var(--bs-dark-rgb);
-    --bs-btn-active-color: var(--bs-white);
-    --bs-btn-active-bg: var(--bs-dark);
-    --bs-btn-active-border-color: var(--bs-dark);
-    --bs-btn-active-shadow: inset 0 3px 5px rgba(0, 0, 0, 0.125);
-    --bs-btn-disabled-color: var(--bs-dark);
-    --bs-btn-disabled-bg: transparent;
-    --bs-btn-disabled-border-color: var(--bs-dark);
-    --bs-gradient: none;
-}
-
-html[data-bs-theme="dark"] .bg-overlay-auto {
-    background-color: rgba(var(--bs-black-rgb), 0.5);
-    backdrop-filter: blur(0.25rem);
-}
-
-html[data-bs-theme="light"] .bg-overlay-auto {
-    background-color: rgba(var(--bs-white-rgb), 0.5);
+.bg-overlay-auto {
+    background-color: rgba(253, 248, 244, 0.6);
     backdrop-filter: blur(0.25rem);
 }
 
